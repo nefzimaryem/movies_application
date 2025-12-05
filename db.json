@@ -1,0 +1,120 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "email": "test@mail.com",
+      "password": "1234"
+    },
+    
+    {
+      "id": "u3",
+      "email": "nefzi@gmail.com",
+      "password": "nefzi123"
+    },
+    {
+      "id": "040c",
+      "email": "marouss@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "964b",
+      "email": "mimou@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "cbd9",
+      "email": "mohsen@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "41cf",
+      "email": "mohsen11@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "3fcf",
+      "email": "mohsen33@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "b801",
+      "email": "hamadi@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "9fa7",
+      "email": "amall@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "2059",
+      "email": "hamza@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "0ce2",
+      "email": "eya@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "1b18",
+      "email": "testtest@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "b9c7",
+      "email": "testtest1@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "ab18",
+      "email": "maryemamal@gmail.com",
+      "password": "123456"
+    }
+    
+  ],
+  "movies": [
+    {
+      "id": "b204",
+      "title": "les nom des autres ",
+      "description": "un beau film",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwCl68HDjtoXRw8p0AVucOFND-2DZn_evv3Q&s"
+    },
+    {
+      "id": "3d72",
+      "title": "le nom de la lune ",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWClcW9coYLeAojregShWSTE1UzW4DCElTyQ&s",
+      "description": "tres bon film"
+    },
+    {
+      "id": "063a",
+      "title": "franz k",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9tjyjvv0iWbB1iyQB2-Z_fhAqxmHfyLGwKA&s",
+      "description": "un film d'action"
+    },
+    {
+      "id": "60b7",
+      "title": "au nom du pere",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYuwzLXP1ko_1zITi90XQPHaEvm1vo25JLsg&s",
+      "description": "film "
+    },
+    {
+      "id": "a0c6",
+      "title": "baba sanfour",
+      "imageUrl": "https://media.hachette.fr/imgArticle/HACHETTEJEUNESSE/2025/9782017299035-001-X.jpeg?source=web",
+      "description": "pere sanfour"
+    },
+    {
+      "id": "2e7c",
+      "title": "malefique ",
+      "description": "film action de bon qualité",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyWAX0KQ7mGxNnzn5BWPD80a7SnCWTXxBGNw&s"
+    },
+    {
+      "id": "b40d",
+      "title": "abc",
+      "description": "abnn",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyWAX0KQ7mGxNnzn5BWPD80a7SnCWTXxBGNw&s"
+    }
+  ]
+}
